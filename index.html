@@ -2,15 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self'; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="stylesheet" href="assets/compliance.css">
+<script src="assets/compliance.js" defer></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>God's Pit Crew | Disaster response from Danville, Virginia since 1999</title>
 <meta name="description" content="God's Pit Crew is a faith-based disaster response team from Danville, Virginia. Blessing Buckets, crews on the ground, new homes and food for neighbors, since 1999.">
 <link rel="icon" href="media/logo.png">
 <meta property="og:image" content="media/team.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="fonts/fonts.css" rel="stylesheet">
 <style>
 :root{
   --asphalt:#0d0d0e; --coal:#17171a; --ink:#141416; --steel:#2a2a2f;
@@ -25,7 +27,7 @@ body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-heigh
 img,video{display:block;max-width:100%}
 a{color:inherit}
 .wrap{width:min(1240px,92vw);margin-inline:auto}
-.eyebrow{font:700 .74rem/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--red);display:inline-flex;align-items:center;gap:.8em}
+.eyebrow{font:700 .74rem/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:#b9141a;display:inline-flex;align-items:center;gap:.8em}
 .eyebrow::before{content:"";width:28px;height:3px;background:var(--flame);border-radius:2px}
 h1,h2,h3{font-family:var(--display);font-weight:900;line-height:.92;text-transform:uppercase;letter-spacing:.005em}
 .serif{font-family:var(--serif);font-weight:400;text-transform:none;letter-spacing:0;font-style:italic}
@@ -119,7 +121,7 @@ nav.top .btn{padding:.8em 1.3em;font-size:.8rem}
 .story .photos .stamp{position:absolute;left:-14px;bottom:12%;z-index:3;background:var(--asphalt);color:#fff;padding:16px 20px;border-radius:4px;font:900 1.1rem/1 var(--display);letter-spacing:.06em;text-transform:uppercase}
 .story .photos .stamp b{display:block;font-size:2.6rem;background:var(--flame);-webkit-background-clip:text;background-clip:text;color:transparent}
 .story h2{font-size:clamp(2.6rem,5.2vw,4.8rem);margin:18px 0 30px}
-.story h2 .serif{display:block;font-size:.62em;color:var(--orange);margin-top:.1em}
+.story h2 .serif{display:block;font-size:.62em;color:#b3520a;margin-top:.1em}
 .story .copy p{font-size:1.1rem;margin-bottom:1.15em;color:#2c2a28;max-width:56ch}
 .story .copy p.big{font-family:var(--serif);font-size:1.7rem;line-height:1.3;color:var(--ink)}
 .story .mv{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
@@ -244,7 +246,7 @@ nav.top .btn{padding:.8em 1.3em;font-size:.8rem}
 .ev .ph{aspect-ratio:4/3;overflow:hidden}
 .ev .ph img{width:100%;height:100%;object-fit:cover}
 .ev .body{padding:20px 20px 24px}
-.ev time{font:700 .74rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.ev time{font:700 .74rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#b9141a}
 .ev h3{font-size:1.6rem;margin:8px 0 8px}
 .ev p{font-size:.93rem;color:#55504a}
 @media(max-width:960px){.ev{grid-template-columns:1fr 1fr}}
@@ -259,7 +261,7 @@ nav.top .btn{padding:.8em 1.3em;font-size:.8rem}
 .split div{display:flex;align-items:center;padding-left:16px;font:900 1.3rem var(--display);color:#140a00;width:0;transition:width 1.6s cubic-bezier(.2,.7,.2,1);white-space:nowrap;overflow:hidden}
 .split .a{background:var(--orange)}
 .split .b{background:var(--yellow);padding-left:8px;font-size:1rem}
-.split .c{background:var(--red);padding-left:6px;font-size:.9rem;color:#fff}
+.split .c{background:#c8161b;padding-left:6px;font-size:.9rem;color:#fff}
 .legend{display:flex;gap:24px;flex-wrap:wrap;font-size:.9rem;color:#4a4641}
 .legend b{font-family:var(--display);font-size:1.2rem;color:var(--ink);margin-right:4px}
 .badges{display:flex;gap:18px;align-items:center;margin-top:28px}
@@ -304,6 +306,7 @@ footer .stripe{height:6px;background:var(--flame);margin-bottom:0}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <div id="progress"></div>
 
 <nav class="top" id="nav">
@@ -314,8 +317,8 @@ footer .stripe{height:6px;background:var(--flame);margin-bottom:0}
       <li><a href="#work">What we do</a></li>
       <li><a href="#build">Building</a></li>
       <li><a href="#events">Events</a></li>
-      <li><a href="https://form.jotform.com/262653786145062" target="_blank" rel="noopener">Volunteer</a></li>
-      <li><a class="btn btn-flame" href="https://godspitcrew.org/donate/" target="_blank" rel="noopener">Donate</a></li>
+      <li><a href="https://form.jotform.com/262653786145062" target="_blank" rel="noopener noreferrer">Volunteer</a></li>
+      <li><a class="btn btn-flame" href="https://godspitcrew.org/donate/" target="_blank" rel="noopener noreferrer">Donate</a></li>
     </ul>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
@@ -334,14 +337,15 @@ footer .stripe{height:6px;background:var(--flame);margin-bottom:0}
       <h1><span class="line"><span>When the storm</span></span><span class="line"><span>moves on,</span></span><span class="line"><span class="flame">we roll in.</span></span></h1>
       <p class="lede">God's Pit Crew is a team of everyday people with trucks, chainsaws, tarps and a whole lot of faith. We show up after tornadoes, floods and hurricanes, and we stay until families can stand back up.</p>
       <div class="ctas">
-        <a class="btn btn-flame" href="https://godspitcrew.org/donate/" target="_blank" rel="noopener">Give to the next response</a>
-        <a class="btn btn-ghost" href="https://form.jotform.com/262653786145062" target="_blank" rel="noopener">Join the crew</a>
+        <a class="btn btn-flame" href="https://godspitcrew.org/donate/" target="_blank" rel="noopener noreferrer">Give to the next response</a>
+        <a class="btn btn-ghost" href="https://form.jotform.com/262653786145062" target="_blank" rel="noopener noreferrer">Join the crew</a>
       </div>
     </div>
     <div class="tag">Hope &middot; Healing &middot; Restoration</div>
     <div class="reveal-text" id="heroReveal"><p>Across the street or around the world, <b>hope shows up</b> in a red T-shirt.</p></div>
   </div>
 </header>
+<main id="main" tabindex="-1">
 
 <div class="ticker" aria-hidden="true"><div class="row">
   <span>Tarp the roofs</span><span>Clear the debris</span><span>Cut the trees</span><span>Muck the houses</span><span>Hand out the buckets</span><span>Frame the walls</span><span>Hand over the keys</span><span>Feed the neighbors</span>
@@ -442,7 +446,7 @@ footer .stripe{height:6px;background:var(--flame);margin-bottom:0}
     </div>
     <div class="foot">
       <p>Relief supplies are staged and the volunteers are trained before disaster hits. That's the whole idea of a pit crew: everybody knows their job, so when the call comes, the wheels are turning in minutes, not days.</p>
-      <a class="btn btn-flame" href="https://godspitcrew.org/donate/" target="_blank" rel="noopener">Fuel a truck</a>
+      <a class="btn btn-flame" href="https://godspitcrew.org/donate/" target="_blank" rel="noopener noreferrer">Fuel a truck</a>
     </div>
   </div>
 </section>
@@ -539,13 +543,13 @@ footer .stripe{height:6px;background:var(--flame);margin-bottom:0}
   <div class="wrap">
     <div class="head">
       <div><span class="eyebrow rv">Come see us</span><h2 class="rv">Upcoming events</h2></div>
-      <a class="btn btn-dark rv" href="https://godspitcrew.org/events/" target="_blank" rel="noopener">All events</a>
+      <a class="btn btn-dark rv" href="https://godspitcrew.org/events/" target="_blank" rel="noopener noreferrer">All events</a>
     </div>
     <div class="ev">
-      <a class="rv" href="https://godspitcrew.org/events/" target="_blank" rel="noopener"><div class="ph"><img src="media/food-box-event.jpg" alt="Drive-through food box distribution" loading="lazy"></div><div class="body"><time>Sat &middot; Dec 12, 2026</time><h3>Dan River Church food boxes</h3><p>A free 25 lb box of food for local families, drive-through style.</p></div></a>
-      <a class="rv d1" href="https://godspitcrew.org/events/" target="_blank" rel="noopener"><div class="ph"><img src="media/banquet.jpg" alt="Worship on stage at the benefit banquet" loading="lazy"></div><div class="body"><time>Fri &middot; Mar 19, 2027</time><h3>Benefit Banquet</h3><p>A night of worship, stories from the field and good food.</p></div></a>
-      <a class="rv d2" href="https://godspitcrew.org/events/" target="_blank" rel="noopener"><div class="ph"><img src="media/golf.jpg" alt="A God's Pit Crew golf cap" loading="lazy"></div><div class="body"><time>Fri &middot; Sep 17, 2027</time><h3>Charity Golf Tournament</h3><p>Grab a foursome. Every swing helps the next response.</p></div></a>
-      <a class="rv d3" href="https://godspitcrew.org/events/" target="_blank" rel="noopener"><div class="ph"><img src="media/womens.jpg" alt="Women singing worship on stage" loading="lazy"></div><div class="body"><time>Sat &middot; Nov 13, 2027</time><h3>Women's Event</h3><p>Worship, encouragement and time together.</p></div></a>
+      <a class="rv" href="https://godspitcrew.org/events/" target="_blank" rel="noopener noreferrer"><div class="ph"><img src="media/food-box-event.jpg" alt="Drive-through food box distribution" loading="lazy"></div><div class="body"><time>Sat &middot; Dec 12, 2026</time><h3>Dan River Church food boxes</h3><p>A free 25 lb box of food for local families, drive-through style.</p></div></a>
+      <a class="rv d1" href="https://godspitcrew.org/events/" target="_blank" rel="noopener noreferrer"><div class="ph"><img src="media/banquet.jpg" alt="Worship on stage at the benefit banquet" loading="lazy"></div><div class="body"><time>Fri &middot; Mar 19, 2027</time><h3>Benefit Banquet</h3><p>A night of worship, stories from the field and good food.</p></div></a>
+      <a class="rv d2" href="https://godspitcrew.org/events/" target="_blank" rel="noopener noreferrer"><div class="ph"><img src="media/golf.jpg" alt="A God's Pit Crew golf cap" loading="lazy"></div><div class="body"><time>Fri &middot; Sep 17, 2027</time><h3>Charity Golf Tournament</h3><p>Grab a foursome. Every swing helps the next response.</p></div></a>
+      <a class="rv d3" href="https://godspitcrew.org/events/" target="_blank" rel="noopener noreferrer"><div class="ph"><img src="media/womens.jpg" alt="Women singing worship on stage" loading="lazy"></div><div class="body"><time>Sat &middot; Nov 13, 2027</time><h3>Women's Event</h3><p>Worship, encouragement and time together.</p></div></a>
     </div>
   </div>
 </section>
@@ -561,9 +565,9 @@ footer .stripe{height:6px;background:var(--flame);margin-bottom:0}
       <div class="split" id="split"><div class="a" data-w="93">93% Programs</div><div class="b" data-w="5">5%</div><div class="c" data-w="2">2%</div></div>
       <div class="legend"><span><b>93%</b>programs</span><span><b>5%</b>fundraising</span><span><b>2%</b>admin</span></div>
       <div class="badges">
-        <a href="https://www.charitynavigator.org/ein/541974979" target="_blank" rel="noopener"><img src="media/cn.png" alt="Charity Navigator Four-Star"></a>
-        <a href="https://app.candid.org/profile/7813240/gods-pit-crew-inc-54-1974979" target="_blank" rel="noopener"><img src="media/candid.png" alt="Candid Platinum Transparency 2025"></a>
-        <a href="https://godspitcrew.org/financials/" target="_blank" rel="noopener" style="font-weight:600">See the financials &rarr;</a>
+        <a href="https://www.charitynavigator.org/ein/541974979" target="_blank" rel="noopener noreferrer"><img src="media/cn.png" alt="Charity Navigator Four-Star"></a>
+        <a href="https://app.candid.org/profile/7813240/gods-pit-crew-inc-54-1974979" target="_blank" rel="noopener noreferrer"><img src="media/candid.png" alt="Candid Platinum Transparency 2025"></a>
+        <a href="https://godspitcrew.org/financials/" target="_blank" rel="noopener noreferrer" style="font-weight:600">See the financials &rarr;</a>
       </div>
     </div>
   </div>
@@ -575,15 +579,16 @@ footer .stripe{height:6px;background:var(--flame);margin-bottom:0}
     <span class="eyebrow" style="color:var(--yellow)">Get in the crew</span>
     <h2 class="rv">The next call is coming. <span class="flame">Be ready with us.</span></h2>
     <p class="rv">You don't need to know how to run a chainsaw. You just need to say yes. Give, go, or send supplies, and you're part of it.</p>
-    <div class="rv"><a class="btn btn-flame" href="https://godspitcrew.org/donate/" target="_blank" rel="noopener">Donate now</a></div>
+    <div class="rv"><a class="btn btn-flame" href="https://godspitcrew.org/donate/" target="_blank" rel="noopener noreferrer">Donate now</a></div>
     <div class="ways">
-      <a class="rv" href="https://form.jotform.com/262653786145062" target="_blank" rel="noopener"><b>Volunteer</b><span>Deploy with a team, or help at headquarters in Danville.</span></a>
-      <a class="rv d1" href="https://godspitcrew.org/relief-supplies" target="_blank" rel="noopener"><b>Donate supplies</b><span>See what's needed most right now and drop it off.</span></a>
-      <a class="rv d2" href="https://godspitcrew.org/charitable-giving/" target="_blank" rel="noopener"><b>Plan a gift</b><span>Stock, trusts and estate giving that keeps the trucks rolling.</span></a>
+      <a class="rv" href="https://form.jotform.com/262653786145062" target="_blank" rel="noopener noreferrer"><b>Volunteer</b><span>Deploy with a team, or help at headquarters in Danville.</span></a>
+      <a class="rv d1" href="https://godspitcrew.org/relief-supplies" target="_blank" rel="noopener noreferrer"><b>Donate supplies</b><span>See what's needed most right now and drop it off.</span></a>
+      <a class="rv d2" href="https://godspitcrew.org/charitable-giving/" target="_blank" rel="noopener noreferrer"><b>Plan a gift</b><span>Stock, trusts and estate giving that keeps the trucks rolling.</span></a>
     </div>
   </div>
 </section>
 
+</main>
 <footer>
   <div class="wrap">
     <div class="grid">
@@ -607,11 +612,11 @@ footer .stripe{height:6px;background:var(--flame);margin-bottom:0}
       <div>
         <h4>Follow along</h4>
         <ul>
-          <li><a href="https://www.facebook.com/GodsPitCrew/" target="_blank" rel="noopener">Facebook</a></li>
-          <li><a href="https://www.instagram.com/godspitcrew/" target="_blank" rel="noopener">Instagram</a></li>
-          <li><a href="https://www.youtube.com/@godspitcrew" target="_blank" rel="noopener">YouTube</a></li>
-          <li><a href="https://twitter.com/GodsPitCrew" target="_blank" rel="noopener">X</a></li>
-          <li><a href="https://godspitcrew.org/shop/" target="_blank" rel="noopener">Shop the gear</a></li>
+          <li><a href="https://www.facebook.com/GodsPitCrew/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://www.instagram.com/godspitcrew/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@godspitcrew" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          <li><a href="https://twitter.com/GodsPitCrew" target="_blank" rel="noopener noreferrer">X</a></li>
+          <li><a href="https://godspitcrew.org/shop/" target="_blank" rel="noopener noreferrer">Shop the gear</a></li>
         </ul>
       </div>
     </div>
@@ -619,79 +624,10 @@ footer .stripe{height:6px;background:var(--flame);margin-bottom:0}
       <span>&copy; 2026 God's Pit Crew. 501(c)(3) &middot; EIN 54-1974979</span>
       <span>Redesign concept. Photos and video belong to God's Pit Crew.</span>
     </div>
-  </div>
+  <p class="legal-links"><a href="privacy.html">Privacy policy</a> · <a href="accessibility.html">Accessibility</a></p>
+</div>
 </footer>
 
-<script>
-(()=>{
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-const nav=$('#nav'), prog=$('#progress');
-$('#menuBtn').addEventListener('click',e=>{const m=$('#menu');m.classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',m.classList.contains('open'))});
-$$('#menu a').forEach(a=>a.addEventListener('click',()=>$('#menu').classList.remove('open')));
-
-// reveal
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
-$$('.rv').forEach(el=>io.observe(el));
-
-// counters
-const fmt=n=>n.toLocaleString('en-US');
-const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
-  const el=e.target,to=+el.dataset.count,suf=el.dataset.suffix||'';if(reduce){el.textContent=fmt(to)+suf;return}
-  const t0=performance.now(),d=1800;const tick=t=>{const k=Math.min(1,(t-t0)/d),v=Math.round(to*(1-Math.pow(1-k,4)));el.textContent=fmt(v)+suf;if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}),{threshold:.6});
-$$('[data-count]').forEach(el=>cio.observe(el));
-
-// split bar
-const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$$('#split div').forEach(d=>d.style.width=d.dataset.w+'%');sio.disconnect()}}),{threshold:.5});
-sio.observe($('#split'));
-
-// lazy program videos
-const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src&&v.dataset.src){v.src=v.dataset.src}v.play().catch(()=>{})}else v.pause()}),{threshold:.25});
-$$('.panel video').forEach(v=>vio.observe(v));
-
-const heroSec=$('.hero'), heroMedia=$('#heroMedia'), heroInner=$('#heroInner'), heroReveal=$('#heroReveal');
-const prog2=$('.programs'), track=$('#track'), dots=$$('#dots b');
-const convoy=$('#convoy'), convoyImg=$('#convoyImg');
-const para=$$('[data-parallax]'), rows=$$('.reel .row'), reel=$('.reel');
-const wide=()=>innerWidth>860;
-function sizePrograms(){ if(wide()){const extra=track.scrollWidth-innerWidth;prog2.style.height=(innerHeight+extra)+'px'}else prog2.style.height='auto' }
-const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
-function frame(){
-  const y=scrollY, H=innerHeight;
-  prog.style.transform=`scaleX(${y/(document.documentElement.scrollHeight-H)})`;
-  nav.classList.toggle('solid',y>40);
-  if(reduce)return;
-  // hero: video scales down & dims, copy lifts, then a line of text takes over
-  const hp=clamp(y/(heroSec.offsetHeight-H),0,1);
-  heroMedia.style.transform=`scale(${1+hp*.12})`;
-  heroMedia.style.filter=`brightness(${1-hp*.55})`;
-  heroInner.style.transform=`translateY(${-hp*120}px)`;
-  heroInner.style.opacity=clamp(1-hp*2.2,0,1);
-  heroReveal.style.opacity=clamp((hp-.45)*3,0,1);
-  heroReveal.style.transform=`translateY(${(1-clamp((hp-.45)*3,0,1))*40}px)`;
-  // programs horizontal
-  if(wide()){
-    const r=prog2.getBoundingClientRect(), total=prog2.offsetHeight-H, p=clamp(-r.top/total,0,1);
-    const extra=track.scrollWidth-innerWidth;
-    track.style.transform=`translateX(${-p*extra}px)`;
-    dots.forEach((d,i)=>d.style.transform=`scaleX(${clamp(p*4-i,0,1)})`);
-  }
-  // convoy pan
-  const cr=convoy.getBoundingClientRect(), cp=clamp(-cr.top/(convoy.offsetHeight-H),0,1);
-  const iw=convoyImg.offsetWidth, over=Math.max(0,iw-innerWidth);
-  convoyImg.style.transform=`translateX(${-cp*over}px) scale(${1.05-cp*.05})`;
-  // parallax images
-  para.forEach(el=>{const b=el.parentElement.getBoundingClientRect();if(b.bottom<-200||b.top>H+200)return;const c=(b.top+b.height/2-H/2);el.style.transform=`translateY(${c*+el.dataset.parallax}px)`});
-  // reel rows
-  const rr=reel.getBoundingClientRect();
-  if(rr.bottom>0&&rr.top<H){const k=(H-rr.top)/(H+rr.height);rows.forEach(row=>{const dir=+row.dataset.dir;const over=row.scrollWidth-innerWidth;row.style.transform=`translateX(${dir<0?-k*over*.6:-(1-k)*over*.6}px)`})}
-}
-let ticking=false;
-addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(()=>{frame();ticking=false})}},{passive:true});
-addEventListener('resize',()=>{sizePrograms();frame()});
-addEventListener('load',()=>{sizePrograms();frame()});
-sizePrograms();frame();
-})();
-</script>
+<script src="js/index.js"></script>
 </body>
 </html>
